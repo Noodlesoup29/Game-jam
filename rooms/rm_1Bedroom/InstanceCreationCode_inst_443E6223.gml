@@ -1,0 +1,1 @@
+setEnemyBoundingAreas(2520,2664);

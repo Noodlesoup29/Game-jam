@@ -1,0 +1,1 @@
+setEnemyBoundingAreas(1660, 1809)

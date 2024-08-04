@@ -1,0 +1,13 @@
+{
+  "$GMScript":"",
+  "%Name":"Automating_scripts",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Automating_scripts",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
